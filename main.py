@@ -6,7 +6,7 @@ import pandas as pd
 
 from weather_fetch import fetch_station_weather, fetch_day_weather, empty_weather
 
-trainNumbers = ['G80', 'G3726', 'G1', 'D1']
+trainNumbers = ['G80','D100','D99']
 result_lists = []
 headers = {
     'Host': 'sharyou.moefactory.com',
